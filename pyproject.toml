@@ -1,0 +1,20 @@
+[project]
+name = "ml-engineering-portfolio"
+version = "0.1.0"
+description = "Hands-on ML engineering projects on invoice OCR and cashback data"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab",
+    "ipykernel",
+    "ruff",
+    "pytest",
+]
